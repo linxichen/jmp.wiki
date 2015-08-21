@@ -12,6 +12,7 @@ I organize reviewed research papers here to prepare for a literature review. Fol
 #### Nay:
 3. [[GroheUribe2012]] agrees with this paper that IST shock has negligible effect on business cycle.
 4. [[LWZ2011]] founds little importance in IST but great importance in depreciation shock.
+5. [[JPT2011]] apparently changed their mind...
 
 ### Classic works:
 
