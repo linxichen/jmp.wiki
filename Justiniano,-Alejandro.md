@@ -1,1 +1,1 @@
-1. [[Investment shocks and the relative price of investment]], RED 2011
+1. [[Investment shocks and the relative price of investment|JPT2011]], RED 2011
