@@ -1,5 +1,12 @@
 by [[Justiniano, Alejandro]] and [[Primiceri, Giorgio]] and [[Tambalotti, Andrea]]
 
+## Meta
+### Converse with what papers?
+1. [[Fisher2006]] says IST shocks is important, when identified with long run restriction in SVAR.
+2. 
+
+## Entry
+
 ### Question: 
 Are investment shocks important driver of business cycle?
 
