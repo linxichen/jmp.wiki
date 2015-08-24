@@ -13,6 +13,8 @@ I organize reviewed research papers here to prepare for a literature review. Fol
 3. [[GroheUribe2012]] agrees with this paper that IST shock has negligible effect on business cycle.
 4. [[LWZ2011]] founds little importance in IST but great importance in depreciation shock.
 5. [[JPT2011]] apparently changed their mind...
+6. [[BeaudryLucke2010]] founds no role for IST and TFP shock, but dominant role for news shock.
+7. [[BFK2010]] uses bottom-up construction of shocks, finds IST to be contractionary.
 
 ### Classic works:
 
